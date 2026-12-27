@@ -22,7 +22,7 @@ function followPointer() {
 async function showProfile(username) {
   document.getElementById("landing").hidden = true;
   document.getElementById("profile").hidden = false;
-  document.title = `${username} on Samo Launcher`;
+  document.title = `${username} on RIFT Launcher`;
   const text = (id, value) => { document.getElementById(id).textContent = value; };
 
   let player = null;
@@ -142,7 +142,7 @@ async function showProfile(username) {
       badges.append(item);
     }
   }
-  document.title = `${player.display_name} on Samo Launcher`;
+  document.title = `${player.display_name} on RIFT Launcher`;
   document.getElementById("card").hidden = false;
 }
 
